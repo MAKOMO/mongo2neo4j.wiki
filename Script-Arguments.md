@@ -1,0 +1,94 @@
+
+### Required Argument
+
+<dl>
+  <dt><tt>mongo_db</tt></dt>
+  <dd>MongoDB DB to be imported</dd>
+</dl>
+
+
+### Optional Arguments
+
+__MongoDB connection__
+
+<dl>
+  <dt><tt>-mh MONGO_HOST, --mongo_host MONGO_HOST</tt></dt>
+  <dd>MongoDB simple hostname or a full MongoDB URI of the form <tt>mongodb://&lt;user&gt;:&lt;password&gt;@&lt;host&gt;:&lt;port&gt;</tt>. Unix domain sockets with percent encoded socket path in the URI. Default: <tt>localhost</tt></dd>
+  <dt><tt>-mp MONGO_PORT, --mongo_port MONGO_PORT</tt></dt>
+  <dd>MongoDB port. Default: <tt>27017</tt></dd>
+</dl>
+
+
+__Neo4j connection__
+
+<dl>
+  <dt><tt>-nh NEO4J_HOST, --neo4j_host NEO4J_HOST</tt></dt>
+  <dd>Neo4j hostname. Default: <tt>localhost</tt></dd>
+  <dt><tt>-np NEO4J_PORT, --neo4j_port NEO4J_PORT</tt></dt>
+  <dd>Neo4j port. Default: <tt>7687</tt></dd>
+  <dt><tt>-nu NEO4J_USER, --neo4j_user NEO4J_USER</tt></dt>
+  <dd>Neo4j user. Default: <tt>neo4j</tt></dd>
+  <dt><tt>-npw NEO4J_PASSWORD, --neo4j_password NEO4J_PASSWORD</tt></dt>
+  <dd>Neo4j password</dd>
+  <dt><tt>-nd NEO4J_DB, --neo4j_db NEO4J_DB</tt></dt>
+  <dd>Neo4j DB to import into. Default: <tt>default Neo4j DB</tt></dd>
+</dl>
+
+__Mapping__
+
+<dl>
+  <dt><tt>-i INCLUDED_COLLECTIONS, --include INCLUDED_COLLECTIONS</tt></dt>
+  <dd>Comma separated collections to be transferred. If not specified, transfer all not excluded ones</dd>
+</dl>
+<dl>
+  <dt><tt>-x EXCLUDED_COLLECTIONS, --exclude EXCLUDED_COLLECTIONS</tt></dt>
+  <dd>Comma separated collections to be excluded. Collection names can have a * at the begin or end to match multiple collections.</dd>
+</dl>
+<dl>
+  <dt><tt>-f EXCLUDED_FIELDS, --exclude_fields EXCLUDED_FIELDS</tt></dt>
+  <dd>Comma separated fields to be ignored. Field names can have a * at the begin or end to match multiple fields.</dd>
+</dl>
+<dl>
+  <dt><tt>-sl SUBLABELS, --sublabels SUBLABELS</tt></dt>
+  <dd>List of <tt>&lt;collection&gt;.&lt;attrib&gt;</tt> of type string or list of strs to create sublabels</dd>
+</dl>
+<dl>
+  <dt><tt>-r RELATIONS, --relations RELATIONS</tt></dt>
+  <dd>List of <tt>&lt;collection&gt;.&lt;attrib&gt;[.&lt;postfix&gt;][,&lt;others&gt;]</tt> fields of type string or list of strings to create sublabels. The optional <tt>&lt;postfix&gt;</tt> is added to the generated sublabel and if <tt>&lt;others&gt;</tt> is given it is used to collect nodes without proper value.</dd>
+</dl>
+<dl>
+  <dt><tt>-lr LIST_RELATIONS, --list_relations LIST_RELATIONS</tt></dt>
+  <dd>List of <tt>&lt;collection&gt;.&lt;attrib&gt;,&lt;collection&gt;.&lt;attrib&gt;</tt> tuples to relations between nodes of list of str/number values and str/number values</dd>
+</dl>
+
+
+__Options__
+
+<dl>
+  <dt><tt>-h, --help</tt></dt>
+  <dd>show a help message and exit</dd>
+</dl>
+<dl>
+  <dt><tt>--conf_export</tt></dt>
+  <dd>Dump config and exit</dd>
+</dl>
+<dl>
+  <dt><tt>--conf CONF</tt></dt>
+  <dd>Read JSON config file. Default: <tt>mongo2neo4j.conf</tt></dd>
+</dl>
+<dl>
+  <dt><tt>-v, --verbose</tt></dt>
+  <dd>Output Cypher</dd>
+</dl>
+<dl>
+  <dt><tt>-s, --simulate</tt></dt>
+  <dd>Don't connect to Neo4j</dd>
+</dl>
+<dl>
+  <dt><tt>-c, --create</tt></dt>
+  <dd>Use CREATE instead of MERGE to create objects in Neo4j</dd>
+</dl>
+<dl>
+  <dt><tt>-k CHUNK_SIZE, --chunk_size CHUNK_SIZE</tt></dt>
+  <dd>Processing objects chunk size. Default: <tt>500</tt></dd>
+</dl>

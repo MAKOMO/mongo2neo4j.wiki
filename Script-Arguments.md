@@ -54,7 +54,7 @@ __Mapping__
 </dl>
 <dl>
   <dt><tt>-r RELATIONS, --relations RELATIONS</tt></dt>
-  <dd>List of <tt>&lt;collection&gt;.&lt;attrib&gt;,&lt;collection&gt;.&lt;attrib&gt;</tt> tuples to relations between nodes of list of str/number values and str/number values</dd>
+  <dd>List of <tt>&lt;collection&gt;.&lt;attrib&gt;,&lt;collection&gt;.&lt;attrib&gt;</tt> tuples to relations between nodes of equal str/number values</dd>
 </dl>
 <dl>
   <dt><tt>-lr LIST_RELATIONS, --list_relations LIST_RELATIONS</tt></dt>

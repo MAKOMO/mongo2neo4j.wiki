@@ -50,8 +50,6 @@ __Mapping__
 </dl>
 <dl>
   <dt><tt>-sl SUBLABELS, --sublabels SUBLABELS</tt></dt>
-  <dd>List of <tt>&lt;collection&gt;.&lt;attrib&gt;</tt> of type string or list of strs to create sublabels</dd>
-
   <dd>List of <tt>&lt;collection&gt;.&lt;attrib&gt;[.&lt;postfix&gt;][,&lt;others&gt;]</tt> fields of type string or list of strings to create sublabels. The optional <tt>&lt;postfix&gt;</tt> is added to the generated sublabel and if <tt>&lt;others&gt;</tt> is given it is used to collect nodes without proper value.
 </dl>
 <dl>

@@ -50,7 +50,7 @@ __Mapping__
 </dl>
 <dl>
   <dt><tt>-sl SUBLABELS, --sublabels SUBLABELS</tt></dt>
-  <dd>List of <tt>&lt;collection&gt;.&lt;field&gt;[.&lt;postfix&gt;][:&lt;super_label&gt;][,&lt;others&gt;]</tt> fields of type string or list of strings to create sublabels. The optional <tt>&lt;postfix&gt;</tt> is added to the generated sublabel, the optional <tt>&lt;super_label&gt;</tt> is assigned to all items and and if <tt>&lt;others&gt;</tt> is given it is used to collect nodes without proper value.
+  <dd>List of <tt>&lt;collection&gt;.&lt;field&gt;[.&lt;postfix&gt;][:&lt;super_label&gt;][,&lt;others&gt;]</tt> fields of type string or list of strings to create sublabels. The optional <tt>&lt;postfix&gt;</tt> is added to the generated sublabel, the optional <tt>&lt;super_label&gt;</tt> is assigned to all items and if <tt>&lt;others&gt;</tt> is given it is used to collect nodes without proper value.
 </dl>
 <dl>
   <dt><tt>-r RELATIONS, --relations RELATIONS</tt></dt>
